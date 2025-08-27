@@ -1,0 +1,14 @@
+Text: The Eiffel Tower is located in Paris, France. It was completed in 1889 and is one of the most visited landmarks in the world.
+Question: Where is the Eiffel Tower located?
+
+Text: The Great Wall of China stretches over 13,000 miles and was built primarily to protect Chinese states from invasions.
+Question: How long is the Great Wall of China?
+
+Text: Water boils at 100 degrees Celsius at standard atmospheric pressure, and it freezes at 0 degrees Celsius.
+Question: At what temperature does water boil?
+
+Text: The Amazon Rainforest is known as the lungs of the Earth because it produces a significant amount of the world's oxygen.
+Question: Why is the Amazon Rainforest called the lungs of the Earth?
+
+Text: The moon orbits the Earth approximately once every 27.3 days and is responsible for the tides due to its gravitational pull.
+Question: How long does it take for the moon to orbit the Earth?
